@@ -1,6 +1,6 @@
 # ECI Tamil Nadu 2026 Round-wise Results
 
-This project scrapes round-wise Assembly election results for Tamil Nadu (state code `S22`) from the Election Commission of India (ECI) website, builds consolidated CSV datasets, and generates visualizations to analyze counting trends.[web:283][web:284]
+This project scrapes round-wise Assembly election results for Tamil Nadu (state code `S22`) from the Election Commission of India (ECI) website, builds consolidated CSV datasets, and generates visualizations to analyze counting trends.
 
 The primary focus is on:
 
@@ -18,9 +18,9 @@ All data is sourced from the official ECI results portal for Assembly Elections 
 - Base: `https://results.eci.gov.in/ResultAcGenMay2026`  
 - Tamil Nadu state code: `S22`  
 - Example round-wise page (AC 21 – Anna Nagar):  
-  `https://results.eci.gov.in/ResultAcGenMay2026/RoundwiseS2221.htm?ac=21`[web:283][web:284]
+  `https://results.eci.gov.in/ResultAcGenMay2026/RoundwiseS2221.htm?ac=21`
 
-> ECI disclaimer (summarised): data is as filled by Returning Officers; final figures for each AC/PC will be published in Form-20.[web:283]
+> ECI disclaimer (summarised): data is as filled by Returning Officers; final figures for each AC/PC will be published in Form-20.
 
 Please respect ECI’s terms of use and be considerate about scraping frequency.
 
@@ -30,7 +30,7 @@ Please respect ECI’s terms of use and be considerate about scraping frequency.
 
 - **Full scrape of Tamil Nadu round-wise results**
   - Iterates all 234 ACs (1–234).
-  - Parses every round’s EVM vote table from the `tab1`, `tab2`, … sections already present in the HTML (no API reverse-engineering or JS execution).[file:282]
+  - Parses every round’s EVM vote table from the `tab1`, `tab2`, … sections already present in the HTML (no API reverse-engineering or JS execution).
   - Builds `tn_roundwise_results.csv` with one row per candidate per round.
 
 - **Top-3 candidate analysis**
