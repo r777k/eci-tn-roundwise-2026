@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+
+# Outputs
+output_tn/
+*.zip
+*.out
+
+# Jupyter
+.ipynb_checkpoints/
